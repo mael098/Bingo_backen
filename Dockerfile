@@ -1,6 +1,6 @@
 FROM node:20-alpine
 
-WORKDIR /opt/partido
+WORKDIR /opt/Bingo_backen
 
 COPY package*.json ./
 RUN npm ci
