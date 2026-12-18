@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bingos",
+  "info": {
+    "singularName": "bingo",
+    "pluralName": "bingos",
+    "displayName": "bingo"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "seccional": {
+      "type": "string"
+    }
+  }
+}

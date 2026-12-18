@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "niveles",
+  "info": {
+    "singularName": "nivel",
+    "pluralName": "niveles",
+    "displayName": "Nivel"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nivel": {
+      "type": "integer"
+    },
+    "descripcion": {
+      "type": "text"
+    },
+    "capturistas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::capturista.capturista",
+      "mappedBy": "nivel"
+    }
+  }
+}

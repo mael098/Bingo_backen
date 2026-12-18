@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "secciones",
+  "info": {
+    "singularName": "seccion",
+    "pluralName": "secciones",
+    "displayName": "seccion"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seccion": {
+      "type": "string"
+    },
+    "votantes": {
+      "type": "integer"
+    }
+  }
+}

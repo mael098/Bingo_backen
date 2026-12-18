@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "capturistas",
+  "info": {
+    "singularName": "capturista",
+    "pluralName": "capturistas",
+    "displayName": "Capturista"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "usuario": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "nivel": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::nivel.nivel",
+      "inversedBy": "capturistas"
+    },
+    "persona": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::persona.persona"
+    }
+  }
+}

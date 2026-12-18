@@ -1,0 +1,126 @@
+{
+  "kind": "collectionType",
+  "collectionName": "personas",
+  "info": {
+    "singularName": "persona",
+    "pluralName": "personas",
+    "displayName": "Persona"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "paterno": {
+      "type": "string"
+    },
+    "materno": {
+      "type": "string"
+    },
+    "foto_frente": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "foto_atras": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "foto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "longitud": {
+      "type": "string"
+    },
+    "latitud": {
+      "type": "string"
+    },
+    "responsable_captura": {
+      "type": "string"
+    },
+    "firma": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "fecha": {
+      "type": "string"
+    },
+    "sexo": {
+      "type": "string"
+    },
+    "tipoafiliacion": {
+      "type": "string"
+    },
+    "cve_electoral": {
+      "type": "string"
+    },
+    "curp": {
+      "type": "string"
+    },
+    "telefono": {
+      "type": "string"
+    },
+    "calle": {
+      "type": "string"
+    },
+    "entrecalles": {
+      "type": "text"
+    },
+    "colonia": {
+      "type": "string"
+    },
+    "seccional": {
+      "type": "string"
+    },
+    "municipio": {
+      "type": "string"
+    },
+    "observaciones": {
+      "type": "text"
+    },
+    "padre": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::persona.persona",
+      "inversedBy": "hijos"
+    },
+    "hijos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::persona.persona",
+      "mappedBy": "padre"
+    },
+    "redes": {
+      "type": "string"
+    }
+  }
+}
