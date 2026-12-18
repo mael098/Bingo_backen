@@ -3,9 +3,10 @@ services:
     image: postgres:16-alpine
     restart: unless-stopped
     environment:
-      POSTGRES_DB: ${DATABASE_NAME:?Define DATABASE_NAME en .env}
-      POSTGRES_USER: ${DATABASE_USERNAME:?Define DATABASE_USERNAME en .env}
-      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:?Define DATABASE_PASSWORD en .env}
+          DATABASE_CLIENT: postgres
+          DATABASE_NAME: ${DATABASE_NAME}
+          DATABASE_USERNAME: ${DATABASE_USERNAME}
+          DATABASE_PASSWORD: ${DATABASE_PASSWORD}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
